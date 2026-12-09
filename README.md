@@ -4,7 +4,7 @@ A web app concept for finding a fresh look for your home: upload a photo of a ro
 
 The room's structure is never touched. Walls, windows, ceiling height and room size stay exactly as they are; doors stay in place; radiators, sockets, beams, fireplaces, stairs and niches stay where they are. Everything else — furniture, floor, wall colours, lighting, textiles — is redesigned in the chosen style, in its current (2026) interpretation.
 
-**Status:** MVP built, not deployed yet. All screens from the UI design work on desktop and phone. Image generation has been tested against the real model in a spike ([`spike/REPORT.md`](spike/REPORT.md)); the full app flow has so far been tested with stubbed API responses.
+**Status:** MVP built and deployed on Vercel. All screens from the UI design work on desktop and phone. Image generation has been tested against the real model in a spike ([`spike/REPORT.md`](spike/REPORT.md)); the full app flow has so far been tested with stubbed API responses.
 
 ## Problem
 
